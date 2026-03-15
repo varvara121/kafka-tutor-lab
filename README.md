@@ -186,3 +186,6 @@ python consumer.py
 # В новом терминале с активированным виртуальным окружением
 python producer.py
 ```
+
+### Пример работы:
+![image](https://github.com/varvara121/kafka-tutor-lab/blob/master/Screenshot.png)
